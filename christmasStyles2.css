@@ -125,7 +125,7 @@ body{
 }
 
 #crimeList p:nth-child(even) {
-	background-color: red
+	background-color: Crimson
 }
 
 @keyframes pulseColor2 {
